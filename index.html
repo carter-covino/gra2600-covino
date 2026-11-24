@@ -12,6 +12,7 @@
 
   <link rel="stylesheet" href="css/styles.css" /> <!-- Global stylesheet for site-wide styling -->
 
+  <link rel="stylesheet" href="css/dark.css" />
   <style>
     .hero-image{
       background-image: url("/assets/hero/friends-sitting.jpg");
@@ -19,8 +20,8 @@
     </style>
 
   <script src="js/includes.js" defer></script> <!-- Deferred JS for future header/footer injection -->
-
- </head>
+    <script src="js/dark-mode.js" defer></script>
+</head>
 
  <body>
 
@@ -28,63 +29,64 @@
 
    This section will eventually be moved into includes/header.html and injected using JavaScript. -->
   <header id="site-header" class="site-header"> <!-- Semantic role: site-wide header --> </header>
+ 
+  
   
    <div class="hero-image">
 <h1>Welcome to My Website</h1>
+
    </div>
  
-</section>
-
-<div class="container-cool">
+<div class="container-cool" id="hero">
   <main class="container">
-
     <h1>Welcome!</h1>
+    
     <p> Welcome to my website, I'm <b>SO</b> glad to have you. This is where I keep most of my projects, completed or not. This website will mostly remain focused on my game design efforts, but you can feel free to look at the about section or misc projects for a little more about me outside of that. Sorry, it's not much! I just like keeping a low profile. Otherwise, I hope you enjoy your time here, and I hope to see you again soon.</p>
 
 <section class="grid-demo">
  
   <div class="card">
-    <img src="/assets/game/BBLogo.png" alt="a cartoony picture of a person running up to another person with the text 'GAME' at the bottom">
+    <img src="/assets/game/BBLogo.png" alt="a cartoony picture of a kid grimacing while holding a water pistol at a pink bunny. On top there is the text 'bun bun panic!: garden infested'">
     <h4>Bun Bun Burrows</h4>
     <p>Bun Bun Burrows info.</p>
-    <a href="bun-bun-burrows.html" class="button">Visit Site</a>
+    <a href="bun-bun-burrows.html" class="button">Visit Bun Bun Burrows Download</a>
   </div>
 
   <div class="card">
-    <img src="/assets/game/AALogo.png" alt="a slightly edited cartoony picture of an angry person running up to another angry person that has a bomb with the text 'GAME 2' at the bottom">
+    <img src="/assets/game/AALogo.png" alt="A cartoony picture with a star with the words 'Animal Ascendance' in it to the top left. There are various animals lookint to the right beneath the star, including a turtle, badger, sheep, and worm.">
     <h4>Animal Ascendance </h4>
     <p>Animal Ascendance info.</p>
-    <a href="animal-ascendance.html" class="button">Visit Site</a>
+    <a href="animal-ascendance.html" class="button">Visit Animal Ascendance Download</a>
   </div>
 
   
   <div class="card">
-    <img src="/assets/hero/women-looking-at-computer.jpg" alt="A house burning down, it is in a terrible state">
+    <img src="/assets/hero/women-looking-at-computer.jpg" alt="two women looking at a computer in a busy workplace">
     <h4>Dev Logs</h4>
     <p>History of my development journey.</p>
-    <a href="development-log.html" class="button">Visit Site</a>
+    <a href="development-log.html" class="button">Visit Dev Logs</a>
   </div>
 
   
   <div class="card">
-    <img src="/assets/hero/making-a-painting.jpg" alt="A picture of a woman in a robber costume with a bag and a toy gun">
+    <img src="/assets/hero/making-a-painting.jpg" alt="A picture of a woman painting another woman in an art studio">
     <h4>Misc Projects</h4>
     <p>My other projects.</p>
-    <a href="misc-projects.html" class="button">Visit Site</a>
+    <a href="misc-projects.html" class="button">Visit Misc Projects</a>
   </div>
 
   <div class="card">
-    <img src="/assets/hero/open-book.jpg" alt="A picture of a cake with colorful frosting and party decor around the cake">
+    <img src="/assets/hero/open-book.jpg" alt="A picture of an open notebook with a pen laid atop it.">
     <h4>About Me</h4>
     <p>Learn a Little about me, the creator of this website.</p>
-    <a href="about.html" class="button">Visit Site</a>
+    <a href="about.html" class="button">Visit About</a>
   </div>
 
   <div class="card">
-    <img src="/assets/hero/fountain-pen-writing-letter.jpg" alt="a picture of colorful oil paint">
+    <img src="/assets/hero/fountain-pen-writing-letter.jpg" alt="a macro shot of a fountain pen writing a letter">
     <h4>Contact</h4>
     <p>Find my contact information.</p>
-    <a href="contact.html" class="button">Visit Site</a>
+    <a href="contact.html" class="button">Visit Contact</a>
   </div>
 </section>
 </main>
@@ -94,7 +96,6 @@
 
   <footer id="site-footer" class="site-footer">
   </footer>
-
  </body>
 
 </html>

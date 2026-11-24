@@ -178,7 +178,7 @@ header .container {
   padding: 8px 16px;
 }
 
-.has-dropdown:hover .submenu {
+.has-dropdown:hover .submenu, .has-dropdown:focus .submenu {
   display: block;
 }
 
