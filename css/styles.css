@@ -143,6 +143,10 @@ header {
   z-index: 1000;
   background-color: darkslategray;
   box-shadow: 0 2px 8px rgba(0,0,0,.25);
+  height: 160px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
 }
 
 header .container {
@@ -201,6 +205,7 @@ ul.navlist li {
     background-color: #FBCDC5;
     color:#245972;
     justify-content: center;
+    max-height: 100px !important;
 }
 
 ul.navlist li a {
@@ -224,7 +229,7 @@ ul.navlist li a:active {
 
 body {
     /* width: 1200px; */
-    padding-top: 123.76px;
+    padding-top: 160px;
     margin: 0 auto;
     background-color: #E6F7FC;
     /* max-width: 1400px; */
