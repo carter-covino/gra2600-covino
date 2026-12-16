@@ -50,6 +50,9 @@ Scroll to the bottom to start adding your dark mode styles
   body.dark-mode .dark {
     display: block !important;
   }
+  body.dark-mode form {
+    background-color: darkslategrey;
+  }
   .dark {
     /* class used to hide elements that only need to be seen when dark mode is enabled */
     display: none;
@@ -115,9 +118,5 @@ Scroll to the bottom to start adding your dark mode styles
     transform: none;
     margin-left: 1.875rem;
     margin-bottom: 0rem;
-  }
-  #dark-mode-toggle .cs-moon {
-    /* change to whatever you need it to be */
-    /* fill: #fff; */
   }
 }

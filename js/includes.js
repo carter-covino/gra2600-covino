@@ -34,7 +34,6 @@ if (!toggle) {
 }
 
 toggle.addEventListener('click', () => {
-  console.log("hi dude");
 	// on click, check localStorage for the dark mode value, use to apply the opposite of what's saved
 	localStorage.getItem('theme') === 'light' ? enableDarkMode() : disableDarkMode();
 });

@@ -184,20 +184,23 @@ header .container {
 
 ul.navlist {
   display: flex;
-  gap:24px;
+  gap:10px;
   /* border: 2px solid blue; */
   list-style: none;
   /* padding: 0; */
   margin: 0;
   justify-content: center;
-  padding: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 
 ul.navlist li {   
   /* border: 2px solid green; */
-  padding: 10px 4px;
+  min-width: 75px;
+  padding: 10px 2px 10px 2px;
     background-color: #FBCDC5;
     color:#245972;
+    justify-content: center;
 }
 
 ul.navlist li a {
@@ -208,6 +211,10 @@ ul.navlist li a {
 
 ul.navlist li a:hover {
     color:#218598;
+}
+
+.no-bg{
+  background-color: rgba(0, 0, 0, 0) !important;
 }
 
 
@@ -465,6 +472,10 @@ border-width: 10px;
     cursor: pointer;
     margin-right: 25px;
 }
+
+.padding{
+  padding: 50px;
+}
  
  
 .hamburger span {
@@ -523,6 +534,13 @@ div.aapage {
        right: 50px;
 
        margin-right: 0;
+
+       margin-top: 40px;
+
+       background-color: rgb(100, 100, 100,0.5);
+       padding: 4px;
+       padding-bottom: 6px;
+       padding-top: 6px;
     }
  
  
@@ -570,7 +588,7 @@ ul.navlist {
     display: flex;
     flex-direction: column;
     width: 80%;
-    font-size: 15px;
+    font-size: 30px;
     gap: 6px;
 }
 
@@ -579,9 +597,10 @@ ul.navlist li {
 }
 
 /* Manage links appearance */
-ul.navlist li a {
+/* ul.navlist li a {
     color: blue;
-}
+} */
+
 header {
     background-color: transparent;
     box-shadow: none;
@@ -610,5 +629,9 @@ h1{
 
 .flex-side{
   float: none;
+}
+
+form {
+  min-width: 0px;
 }
 }
