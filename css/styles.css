@@ -242,6 +242,10 @@ body {
   position: relative;
 }
 
+div.container {
+  padding-bottom: 20px;
+}
+
 h1,h2,h3,h4,h5,h6{
     font-family: 'Trebuchet MS';
     line-height: 1.3;
