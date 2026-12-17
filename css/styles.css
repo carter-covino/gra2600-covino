@@ -586,6 +586,7 @@ nav {
     width: 50%;
     background-color: darkslategrey;
     margin-left: 25%;
+    padding-top: 500px;
 }
 
 /* Stack nav links vertically */
