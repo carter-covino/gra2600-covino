@@ -53,6 +53,15 @@ Scroll to the bottom to start adding your dark mode styles
   body.dark-mode form {
     background-color: darkslategrey;
   }
+  body.dark-mode a {
+    color: aqua;
+  }
+  body.dark-mode a:visited {
+    color: magenta !important;
+  }
+  body.dark-mode a:hover {
+    color: pink;
+  }
   .dark {
     /* class used to hide elements that only need to be seen when dark mode is enabled */
     display: none;
